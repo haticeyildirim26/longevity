@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-dark: #0D4F4F;
+  --color-teal-medium: #134E4A;
+  --color-gold: #FFD700;
+  --color-green-start: #10B981;
+  --color-green-end: #059669;
+}
+
+body {
+  @apply bg-teal-dark text-slate-900 font-sans antialiased;
+  background: linear-gradient(135deg, var(--color-teal-dark) 0%, var(--color-teal-medium) 100%);
+  min-height: 100vh;
+}
+
+.prompt-box {
+  @apply bg-slate-900 text-slate-100 p-4 rounded-lg font-mono text-sm overflow-x-auto relative;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-xl p-6 mb-6;
+}
+
+.btn-primary {
+  @apply bg-linear-to-r from-green-start to-green-end text-white font-bold py-3 px-6 rounded-xl transition-all hover:scale-105 active:scale-95 shadow-lg flex items-center justify-center gap-2;
+}
+
+.tab-btn {
+  @apply px-4 py-2 rounded-full text-sm font-medium transition-all whitespace-nowrap;
+}
+
+.tab-btn-active {
+  @apply bg-gold text-teal-dark shadow-md;
+}
+
+.tab-btn-inactive {
+  @apply bg-teal-medium/50 text-white/70 hover:bg-teal-medium/80;
+}
